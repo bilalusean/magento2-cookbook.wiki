@@ -82,7 +82,12 @@ Install Magento 2 via command line
     cd /var/www/html/
     php bin/magento setup:install --base-url=http://magento.default.m243p1/ --db-host=172.18.0.3 --db-name=m243p1 --db-user=magento --db-password=magento --admin-firstname=Magento --admin-lastname=User --admin-email=user@example.com --admin-user=admin --admin-password=admin123 --language=en_US --currency=USD --timezone=America/Chicago --use-rewrites=1 --search-engine=elasticsearch7 --elasticsearch-host=172.18.0.2 --elasticsearch-port=9200
 
+Set permission (777 permission is not recommended for production)
+
+    chmod -R 777 var/ generated/ pub/
+
 The successful installation looks like the below screenshot:
 
 ![Successful Magento 2.4.3 Command Line Installation](https://i.ibb.co/KwC1GKm/image.png)
 
+![Frontend Default Magento 2.4.3 with sample data](https://i.ibb.co/bJ1Sx8H/image.png)
