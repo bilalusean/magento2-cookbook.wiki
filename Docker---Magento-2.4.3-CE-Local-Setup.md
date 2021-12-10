@@ -84,5 +84,5 @@ Install Magento 2 via command line
 
 The successful installation looks like the below screenshot:
 
-![Successful Magento 2.4.3 Command Line Installation](https://ibb.co/BN81Pnw)
+![Successful Magento 2.4.3 Command Line Installation](https://i.ibb.co/KwC1GKm/image.png)
 
