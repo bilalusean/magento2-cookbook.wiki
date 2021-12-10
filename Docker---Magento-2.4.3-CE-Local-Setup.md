@@ -17,6 +17,8 @@ Run Mysql docker container
     docker run --name mysql80 -v /docker-local-setup/mysql80/mysql:/etc/mysql --net bilal-local-development-network --ip 172.18.0.3 -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:8.0
 
 Run **apache + php** container
+
+Before run the below command please download the Magento 2.4.3 zip file from [Magento download page](https://magento.com/tech-resources/download) and extract zip file in `/var/www/html/magento-default-setup/m243p1`
    
     docker run -it -d --name m243p1 -v /var/www/html/magento-default-setup/m243p1:/var/www/html --net bilal-local-development-network --ip 172.18.0.4 -p 80:80 -p 443:443 --privileged ubuntu:20.04
 
