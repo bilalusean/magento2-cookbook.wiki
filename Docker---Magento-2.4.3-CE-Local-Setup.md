@@ -99,6 +99,10 @@ The successful installation looks like the below screenshot:
 
 ![Successful Magento 2.4.3 Command Line Installation](https://i.ibb.co/KwC1GKm/image.png)
 
-**Frontend**
+After that add the below entry in the local /etc/hosts file
+
+    172.18.0.4 magento.default.m243p1
+
+Now we can able to see the frontend
 
 ![Frontend Default Magento 2.4.3 with sample data](https://i.ibb.co/bJ1Sx8H/image.png)
