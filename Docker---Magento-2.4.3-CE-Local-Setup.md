@@ -90,4 +90,6 @@ The successful installation looks like the below screenshot:
 
 ![Successful Magento 2.4.3 Command Line Installation](https://i.ibb.co/KwC1GKm/image.png)
 
+**Frontend**
+
 ![Frontend Default Magento 2.4.3 with sample data](https://i.ibb.co/bJ1Sx8H/image.png)
